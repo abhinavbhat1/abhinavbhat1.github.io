@@ -94,10 +94,12 @@ a:hover { text-decoration-color: currentColor; }
 [data-theme="dark"] .theme .i-moon { display: none; }
 
 /* ── Intro ── */
-.intro { display: grid; grid-template-columns: minmax(0, 1fr) 216px; gap: 72px; align-items: start; padding-top: clamp(40px, 4.4vw, 64px); }
+.intro { display: grid; grid-template-columns: minmax(0, 1fr) 216px; gap: 72px; align-items: center; padding-top: clamp(40px, 4.4vw, 64px); }
 h1 { font-size: clamp(44px, 6.4vw, 76px); font-weight: 800; letter-spacing: -.035em; line-height: 1; }
 .role { margin-top: 16px; font-size: 16px; color: var(--muted); }
-.bio { margin-top: 24px; display: grid; gap: 14px; font-size: 18px; line-height: 1.6; max-width: 34em; }
+.bio { margin-top: 24px; display: grid; gap: 14px; font-size: 18px; line-height: 1.6; max-width: 40em; }
+.bio p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 8 4 4; }
+.bio .ask { margin-top: 10px; color: var(--ink); font-weight: 500; }
 .bio p:first-child { color: var(--ink); }
 .icons { display: flex; justify-content: center; gap: 4px; margin-top: 12px; }
 .icons a { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; color: var(--muted); transition: color .15s ease, background-color .15s ease, transform .15s ease; }
